@@ -952,7 +952,7 @@ const RosegoldScratchCard = () => {
   };
 
   return (
-      <section className="relative py-14 sm:py-20 px-4 max-w-3xl mx-auto z-20">
+      <section className="relative py-5 sm:py-5 px-4 max-w-3xl mx-auto z-20">
         <motion.div
             initial={{ opacity: 0, y: 22 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -1130,7 +1130,7 @@ const AstrolabeCountdown = () => {
   ];
 
   return (
-      <section className="relative py-14 sm:py-20 px-4 max-w-4xl mx-auto z-20">
+      <section className="relative py-5 sm:py-5 px-4 max-w-4xl mx-auto z-20">
         <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -1242,7 +1242,7 @@ const RoyalEventsShowcase = () => {
   ];
 
   return (
-      <section className="relative py-16 sm:py-24 px-4 max-w-6xl mx-auto z-20">
+      <section className="relative py-5 sm:py-5 px-4 max-w-6xl mx-auto z-20">
         <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -1399,7 +1399,7 @@ const ArchitecturalVenuePlaque = () => {
       'https://www.google.com/maps/search/?api=1&query=Zam+Zam+Marriage+Hall+Babar+Town+Garh+Road+Samundri';
 
   return (
-      <section className="relative py-14 sm:py-20 px-4 max-w-4xl mx-auto z-20">
+      <section className="relative py-5 sm:py-5 px-4 max-w-4xl mx-auto z-20">
         <motion.div
             initial={{ opacity: 0, y: 28 }}
             whileInView={{ opacity: 1, y: 0 }}

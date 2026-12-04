@@ -952,7 +952,7 @@ const RosegoldScratchCard = () => {
   };
 
   return (
-      <section className="relative py-14 sm:py-20 px-4 max-w-3xl mx-auto z-20">
+      <section className="relative py-5 sm:py-5 px-4 max-w-3xl mx-auto z-20">
         <motion.div
             initial={{ opacity: 0, y: 22 }}
             whileInView={{ opacity: 1, y: 0 }}
