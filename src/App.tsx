@@ -1224,7 +1224,7 @@ const RoyalEventsShowcase = () => {
       urduTitle: 'دعوتِ ولیمہ',
       day: 'Sunday',
       date: '27 December 2026',
-      time: '5:00 PM',
+      time: '1:00 PM',
       venueLabel: 'Marriage Hall',
       venue: 'Zam Zam Marriage Hall, Samundri',
       mapsUrl: null,
